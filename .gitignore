@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.qa/
+sample/
+*.log
+.env
+.env.*
+
