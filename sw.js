@@ -1,6 +1,6 @@
 /* The production build fills this list with the complete versioned app shell. */
-const VERSION = '7c8e98bd1f86e1c2'
-const FILES = ["./assets/index-C1SYjlh-.css","./assets/index-sEcrfv1r.js","./data/bundle.enc","./data/figures.enc","./data/lessons.enc","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./manifest.webmanifest","./study-cat.svg"]
+const VERSION = '89639131f702b53a'
+const FILES = ["./assets/index-CB9CmQKB.css","./assets/index-Cvx8nJEV.js","./data/bundle.enc","./data/figures.enc","./data/lessons.enc","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./manifest.webmanifest","./study-cat.svg"]
 const PREFIX = 'ganonyang:' + self.registration.scope + ':'
 const CACHE = PREFIX + VERSION
 const local = path => new URL(path, self.registration.scope).href
